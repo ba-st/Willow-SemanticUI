@@ -31,12 +31,12 @@ BaselineOfWillowSemanticUI >> projectClass [
 { #category : 'baselines' }
 BaselineOfWillowSemanticUI >> setUpDependencies: spec [
 
-	spec
-		baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v16' ];
-		project: 'Willow-Deployment' copyFrom: 'Willow' with: [ spec loads: 'Deployment' ];
-		project: 'Willow-SUnit' copyFrom: 'Willow' with: [ spec loads: 'Dependent-SUnit-Extensions' ];
-		project: 'Willow-Core-Tests' copyFrom: 'Willow' with: [ spec loads: 'Tests' ];
-		project: 'Willow-Tools' copyFrom: 'Willow' with: [ spec loads: 'Tools' ]
+  spec
+    baseline: 'Willow' with: [ spec repository: 'github://ba-st/Willow:v17' ];
+    project: 'Willow-Deployment' copyFrom: 'Willow' with: [ spec loads: 'Deployment' ];
+    project: 'Willow-SUnit' copyFrom: 'Willow' with: [ spec loads: 'Dependent-SUnit-Extensions' ];
+    project: 'Willow-Core-Tests' copyFrom: 'Willow' with: [ spec loads: 'Tests' ];
+    project: 'Willow-Tools' copyFrom: 'Willow' with: [ spec loads: 'Tools' ]
 ]
 
 { #category : 'baselines' }
